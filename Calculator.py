@@ -1,4 +1,6 @@
+print("**************************")
 print("Simple Calculator")
+print("**************************")
 user_choice="y"
 user_choice=input("Do you want to perform the calculation (y/n) : ").lower()
 while user_choice=="y":
